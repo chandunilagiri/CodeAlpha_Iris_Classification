@@ -184,5 +184,4 @@ This project successfully classifies Iris flowers using a Random Forest Classifi
 
 ## Author
 
-Nandini
-
+Purna Chandra Rao Nilagiri
